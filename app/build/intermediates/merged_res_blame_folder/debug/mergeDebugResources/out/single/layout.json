@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-mergeDebugResources-36:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-mergeDebugResources-36:\\layout\\item_scheduled_session.xml",
+        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\layout\\item_scheduled_session.xml"
+    },
+    {
+        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-mergeDebugResources-36:\\layout\\activity_add_task.xml",
+        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\layout\\activity_add_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-mergeDebugResources-36:\\layout\\item_task.xml",
+        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\layout\\item_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-mergeDebugResources-36:\\layout\\activity_schedule.xml",
+        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\layout\\activity_schedule.xml"
+    },
+    {
+        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-mergeDebugResources-36:\\layout\\activity_edit_task.xml",
+        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\layout\\activity_edit_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-mergeDebugResources-36:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-mergeDebugResources-36:\\layout\\item_free_time.xml",
+        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\layout\\item_free_time.xml"
+    },
+    {
+        "merged": "com.example.studyplanner.app-mergeDebugResources-36:/layout/activity_edit_task.xml",
+        "source": "com.example.studyplanner.app-main-39:/layout/activity_edit_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-mergeDebugResources-36:\\layout\\activity_free_time.xml",
+        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\layout\\activity_free_time.xml"
+    }
+]

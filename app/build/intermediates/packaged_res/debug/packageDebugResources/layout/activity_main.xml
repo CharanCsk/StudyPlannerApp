@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="@drawable/gradient_background">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:elevation="8dp"
+            app:cardCornerRadius="16dp"
+            app:cardBackgroundColor="#FFFFFF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:gravity="center">
+
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/ic_study_icon"
+                    android:layout_marginBottom="8dp"
+                    android:tint="@color/primary_color"/>
+
+                <TextView
+                    android:id="@+id/hello_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Study Planner App"
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/primary_color"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.02"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Organize your studies efficiently"
+                    android:textSize="14sp"
+                    android:textColor="@color/secondary_text_color"
+                    android:layout_marginTop="4dp"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_add_task"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Add New Task"
+            android:onClick="openAddTask"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/primary_color"
+            android:layout_marginBottom="20dp"
+            android:elevation="4dp"
+            app:cornerRadius="12dp"
+            app:icon="@drawable/ic_add"
+            app:iconGravity="textStart"
+            app:iconSize="24dp"
+            app:iconTint="@android:color/white"
+            app:rippleColor="@color/primary_color_light"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_marginBottom="20dp"
+            android:elevation="4dp"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="@android:color/white">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="8dp"
+                android:clipToPadding="false"
+                android:scrollbars="vertical"
+                android:nestedScrollingEnabled="true"/>
+
+        </androidx.cardview.widget.CardView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_horizontal"
+            android:layout_marginBottom="16dp"
+            android:baselineAligned="false">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/filterAll"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="All"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_color"
+                android:layout_marginEnd="2dp"
+                android:singleLine="true"
+                android:ellipsize="none"
+                app:cornerRadius="24dp"
+                app:strokeColor="@color/primary_color"
+                app:strokeWidth="2dp"
+                app:icon="@drawable/ic_list"
+                app:iconSize="16dp"
+                app:iconTint="@color/primary_color"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/filterCompleted"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Completed"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/success_color"
+                android:layout_marginStart="2dp"
+                android:layout_marginEnd="2dp"
+                android:singleLine="true"
+                android:ellipsize="none"
+                app:cornerRadius="24dp"
+                app:strokeColor="@color/success_color"
+                app:strokeWidth="2dp"
+                app:icon="@drawable/ic_check"
+                app:iconSize="16dp"
+                app:iconTint="@color/success_color"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/filterPending"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Upcoming"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/warning_color"
+                android:layout_marginStart="2dp"
+                android:singleLine="true"
+                android:ellipsize="none"
+                app:cornerRadius="24dp"
+                app:strokeColor="@color/warning_color"
+                app:strokeWidth="2dp"
+                app:icon="@drawable/ic_clock"
+                app:iconSize="16dp"
+                app:iconTint="@color/warning_color"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/button_free_time"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:text="Set Free Time"
+                android:onClick="openFreeTime"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:backgroundTint="@color/secondary_color"
+                android:layout_marginEnd="8dp"
+                android:elevation="4dp"
+                app:cornerRadius="12dp"
+                app:icon="@drawable/ic_schedule"
+                app:iconGravity="textStart"
+                app:iconSize="20dp"
+                app:iconTint="@android:color/white"
+                app:rippleColor="@color/secondary_color_light"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/button_schedule"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:text="Generate Schedule"
+                android:onClick="generateSchedule"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:backgroundTint="@color/accent_color"
+                android:layout_marginStart="8dp"
+                android:elevation="4dp"
+                app:cornerRadius="12dp"
+                app:icon="@drawable/ic_auto_schedule"
+                app:iconGravity="textStart"
+                app:iconSize="20dp"
+                app:iconTint="@android:color/white"
+                app:rippleColor="@color/accent_color_light"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

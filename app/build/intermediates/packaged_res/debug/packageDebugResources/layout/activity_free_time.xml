@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".FreeTimeActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add Free Time Slot"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp"/>
+
+    <Spinner
+        android:id="@+id/spinnerDayOfWeek"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/editTextFromTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="From Time (HH:mm, e.g., 09:00)"
+        android:inputType="time"
+        android:focusable="false"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/editTextToTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="To Time (HH:mm, e.g., 12:00)"
+        android:inputType="time"
+        android:focusable="false"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/buttonAddFreeSlot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Free Slot"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Current Free Slots:"
+        android:textSize="18sp"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="8dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewFreeSlots"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <Button
+        android:id="@+id/buttonDeleteAllFreeSlots"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Delete All Free Slots"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#D32F2F"
+        android:textColor="@android:color/white"/>
+</LinearLayout>

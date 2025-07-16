@@ -1,0 +1,617 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:2:1-55:12
+INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:2:1-55:12
+INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:2:1-55:12
+INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:2:1-55:12
+MERGED from [androidx.databinding:viewbinding:8.11.1] C:\Users\chara\.gradle\caches\8.13\transforms\1abc916a77b1756ced9bbaec9104c431\transformed\jetified-viewbinding-8.11.1\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\chara\.gradle\caches\8.13\transforms\4347c49e1512b26e12dcfeb7b5a540f4\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\chara\.gradle\caches\8.13\transforms\c323cb3391f7712fedcf9ddbc0b93cc5\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\34c4dc83495b0c7b7edf95a0f1773e7e\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\1aec09faf681e1da898b7c2acaf86d77\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\chara\.gradle\caches\8.13\transforms\3db4320017cbdd5f0c7d63d83fa85e12\transformed\recyclerview-1.3.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\chara\.gradle\caches\8.13\transforms\44c28b48984498ffb2dbfd5d7efaa65b\transformed\jetified-viewpager2-1.1.0-beta02\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\chara\.gradle\caches\8.13\transforms\2d432f8b9cb03af16c9bf1dddb3215f4\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\chara\.gradle\caches\8.13\transforms\ce3755f5cef8db4933ab657d05b63db7\transformed\jetified-activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\d89ec745d0c4e744ff022362803e0194\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:17:1-145:12
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\a13067a53daf843bcfb813f92026444f\transformed\room-runtime-2.6.1\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\chara\.gradle\caches\8.13\transforms\a12ad7a83fcc1344457d6f7a4359276d\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\chara\.gradle\caches\8.13\transforms\6b93cfe62f82596a55d02366b3b3e581\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\chara\.gradle\caches\8.13\transforms\9b30df30980604b6e7576e68f4c9cfa0\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\chara\.gradle\caches\8.13\transforms\e4d00ae03980869ae5774dbd970c1243\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\2aa6fe30694493a24a0bcd7a2dea5fd5\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\chara\.gradle\caches\8.13\transforms\bc23b1293a9281ad3b4a6d5a76116aef\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\chara\.gradle\caches\8.13\transforms\9a25239cc09332d10effc4f3842627ea\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\chara\.gradle\caches\8.13\transforms\9c05cfdff465f6a6a425f7812873e04e\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\bb71ff822774e4a139dfebd7ca79d002\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\d1f3d18a09d300032c14933a347f439a\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\chara\.gradle\caches\8.13\transforms\49ca638c57459a99013a05daa0de7c05\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\1be275608c1688570c24f2ddff35d2e7\transformed\jetified-lifecycle-service-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\2440ef776289670e17f713d40b13b7ae\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\32f18e5a6fb8160187be70d19435fecd\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\ce48787d16f3d3ac70d6ec547d7c67c3\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\c82f599c90e848d084d08bfe684d3b13\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\5550358521c9990ddb87e007e6169c3d\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\5d8063eba1a37ec37b8275ece45be3d1\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\878857a3c331c3f86a255cbad335c7ff\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\69cb6fa5f3f0da7f8aeee2ffceaa9948\transformed\jetified-core-ktx-1.9.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\4c10fcb476db5f5985c950a6cd8d9aa2\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\chara\.gradle\caches\8.13\transforms\588dbb8a5a41464d9191ab860fcecb24\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\c78b3d8c1a940b2bc777d584e2f71ec9\transformed\core-1.9.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\d47d740661305eed49edeb32b329d540\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\chara\.gradle\caches\8.13\transforms\b875524e5d23a32b51696f2027a71a7a\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\956dd20e852f191f61f33a3727ff1a6d\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\chara\.gradle\caches\8.13\transforms\3b7840dfeccb64ed9ef5887a9a20f06b\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\chara\.gradle\caches\8.13\transforms\d18c6d3cc6ea1b7b8ee1cbff4816a1d0\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\chara\.gradle\caches\8.13\transforms\eda85ace2c05257a4fd69cced0edb796\transformed\sqlite-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\chara\.gradle\caches\8.13\transforms\c6f9a6e5dfed330c8628239b99123da0\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\d2d860caa1baab3801640f3ff79a2a6b\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\dfe4881f19289205f18169b1c978875f\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\5ee0e6eb1624c646855915754c4b14ef\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\d9bec107f03b23343d68eed3870b6e2f\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\0557acab12fd4c4e623dee07fd737d9d\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:5:5-81
+MERGED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:27:5-81
+MERGED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:27:5-81
+	android:name
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:5:22-78
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:8:5-77
+	android:name
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:8:22-74
+uses-permission#android.permission.WAKE_LOCK
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:11:5-68
+MERGED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:25:5-68
+MERGED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:25:5-68
+	android:name
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:11:22-65
+uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:14:5-95
+	android:name
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:14:22-92
+uses-permission#android.permission.VIBRATE
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:17:5-66
+	android:name
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:17:22-63
+application
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:19:5-53:19
+INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:19:5-53:19
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\chara\.gradle\caches\8.13\transforms\4347c49e1512b26e12dcfeb7b5a540f4\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\chara\.gradle\caches\8.13\transforms\4347c49e1512b26e12dcfeb7b5a540f4\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\chara\.gradle\caches\8.13\transforms\c323cb3391f7712fedcf9ddbc0b93cc5\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\chara\.gradle\caches\8.13\transforms\c323cb3391f7712fedcf9ddbc0b93cc5\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:30:5-143:19
+MERGED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:30:5-143:19
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\a13067a53daf843bcfb813f92026444f\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\a13067a53daf843bcfb813f92026444f\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\chara\.gradle\caches\8.13\transforms\6b93cfe62f82596a55d02366b3b3e581\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\chara\.gradle\caches\8.13\transforms\6b93cfe62f82596a55d02366b3b3e581\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\2440ef776289670e17f713d40b13b7ae\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\2440ef776289670e17f713d40b13b7ae\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\c78b3d8c1a940b2bc777d584e2f71ec9\transformed\core-1.9.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\c78b3d8c1a940b2bc777d584e2f71ec9\transformed\core-1.9.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\chara\.gradle\caches\8.13\transforms\b875524e5d23a32b51696f2027a71a7a\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\chara\.gradle\caches\8.13\transforms\b875524e5d23a32b51696f2027a71a7a\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\chara\.gradle\caches\8.13\transforms\c6f9a6e5dfed330c8628239b99123da0\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\chara\.gradle\caches\8.13\transforms\c6f9a6e5dfed330c8628239b99123da0\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\c78b3d8c1a940b2bc777d584e2f71ec9\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:24:9-35
+	android:label
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:22:9-38
+	android:roundIcon
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:23:9-54
+	android:icon
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:21:9-43
+	android:allowBackup
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:20:9-35
+	android:theme
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:25:9-58
+activity#com.example.studyplanner.SplashActivity
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:27:9-32:20
+	android:exported
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:27:50-73
+	android:name
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:27:19-49
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:28:13-31:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:29:17-69
+	android:name
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:29:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:30:17-77
+	android:name
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:30:27-74
+activity#com.example.studyplanner.MainActivity
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:34:9-74
+	android:exported
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:34:48-71
+	android:name
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:34:19-47
+activity#com.example.studyplanner.AddTaskActivity
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:35:9-77
+	android:exported
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:35:51-74
+	android:name
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:35:19-50
+activity#com.example.studyplanner.EditTaskActivity
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:36:9-79
+	android:exported
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:36:52-76
+	android:name
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:36:19-51
+activity#com.example.studyplanner.FreeTimeActivity
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:37:9-112
+	android:label
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:37:52-84
+	android:exported
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:37:85-109
+	android:name
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:37:19-51
+activity#com.example.studyplanner.ScheduleActivity
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:38:9-79
+	android:exported
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:38:52-76
+	android:name
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:38:19-51
+receiver#com.example.studyplanner.BootReceiver
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:41:9-51:20
+	android:enabled
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:42:13-35
+	android:exported
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:43:13-36
+	android:directBootAware
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:44:13-43
+	android:name
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:41:19-47
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.LOCKED_BOOT_COMPLETED+action:name:android.intent.action.QUICKBOOT_POWERON+category:name:android.intent.category.DEFAULT
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:45:13-50:29
+	android:priority
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:45:28-51
+action#android.intent.action.BOOT_COMPLETED
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:46:17-79
+	android:name
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:46:25-76
+action#android.intent.action.QUICKBOOT_POWERON
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:47:17-82
+	android:name
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:47:25-79
+action#android.intent.action.LOCKED_BOOT_COMPLETED
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:48:17-86
+	android:name
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:48:25-83
+category#android.intent.category.DEFAULT
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:49:17-76
+	android:name
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:49:27-73
+uses-sdk
+INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.11.1] C:\Users\chara\.gradle\caches\8.13\transforms\1abc916a77b1756ced9bbaec9104c431\transformed\jetified-viewbinding-8.11.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.11.1] C:\Users\chara\.gradle\caches\8.13\transforms\1abc916a77b1756ced9bbaec9104c431\transformed\jetified-viewbinding-8.11.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\chara\.gradle\caches\8.13\transforms\4347c49e1512b26e12dcfeb7b5a540f4\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\chara\.gradle\caches\8.13\transforms\4347c49e1512b26e12dcfeb7b5a540f4\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\chara\.gradle\caches\8.13\transforms\c323cb3391f7712fedcf9ddbc0b93cc5\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\chara\.gradle\caches\8.13\transforms\c323cb3391f7712fedcf9ddbc0b93cc5\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\34c4dc83495b0c7b7edf95a0f1773e7e\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\34c4dc83495b0c7b7edf95a0f1773e7e\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\1aec09faf681e1da898b7c2acaf86d77\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\1aec09faf681e1da898b7c2acaf86d77\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\chara\.gradle\caches\8.13\transforms\3db4320017cbdd5f0c7d63d83fa85e12\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\chara\.gradle\caches\8.13\transforms\3db4320017cbdd5f0c7d63d83fa85e12\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\chara\.gradle\caches\8.13\transforms\44c28b48984498ffb2dbfd5d7efaa65b\transformed\jetified-viewpager2-1.1.0-beta02\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\chara\.gradle\caches\8.13\transforms\44c28b48984498ffb2dbfd5d7efaa65b\transformed\jetified-viewpager2-1.1.0-beta02\AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\chara\.gradle\caches\8.13\transforms\2d432f8b9cb03af16c9bf1dddb3215f4\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\chara\.gradle\caches\8.13\transforms\2d432f8b9cb03af16c9bf1dddb3215f4\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\chara\.gradle\caches\8.13\transforms\ce3755f5cef8db4933ab657d05b63db7\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\chara\.gradle\caches\8.13\transforms\ce3755f5cef8db4933ab657d05b63db7\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\d89ec745d0c4e744ff022362803e0194\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\d89ec745d0c4e744ff022362803e0194\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\a13067a53daf843bcfb813f92026444f\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\a13067a53daf843bcfb813f92026444f\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\chara\.gradle\caches\8.13\transforms\a12ad7a83fcc1344457d6f7a4359276d\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\chara\.gradle\caches\8.13\transforms\a12ad7a83fcc1344457d6f7a4359276d\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\chara\.gradle\caches\8.13\transforms\6b93cfe62f82596a55d02366b3b3e581\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\chara\.gradle\caches\8.13\transforms\6b93cfe62f82596a55d02366b3b3e581\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\chara\.gradle\caches\8.13\transforms\9b30df30980604b6e7576e68f4c9cfa0\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\chara\.gradle\caches\8.13\transforms\9b30df30980604b6e7576e68f4c9cfa0\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\chara\.gradle\caches\8.13\transforms\e4d00ae03980869ae5774dbd970c1243\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\chara\.gradle\caches\8.13\transforms\e4d00ae03980869ae5774dbd970c1243\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\2aa6fe30694493a24a0bcd7a2dea5fd5\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\2aa6fe30694493a24a0bcd7a2dea5fd5\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\chara\.gradle\caches\8.13\transforms\bc23b1293a9281ad3b4a6d5a76116aef\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\chara\.gradle\caches\8.13\transforms\bc23b1293a9281ad3b4a6d5a76116aef\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\chara\.gradle\caches\8.13\transforms\9a25239cc09332d10effc4f3842627ea\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\chara\.gradle\caches\8.13\transforms\9a25239cc09332d10effc4f3842627ea\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\chara\.gradle\caches\8.13\transforms\9c05cfdff465f6a6a425f7812873e04e\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\chara\.gradle\caches\8.13\transforms\9c05cfdff465f6a6a425f7812873e04e\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\bb71ff822774e4a139dfebd7ca79d002\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\bb71ff822774e4a139dfebd7ca79d002\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\d1f3d18a09d300032c14933a347f439a\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\d1f3d18a09d300032c14933a347f439a\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\chara\.gradle\caches\8.13\transforms\49ca638c57459a99013a05daa0de7c05\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\chara\.gradle\caches\8.13\transforms\49ca638c57459a99013a05daa0de7c05\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\1be275608c1688570c24f2ddff35d2e7\transformed\jetified-lifecycle-service-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\1be275608c1688570c24f2ddff35d2e7\transformed\jetified-lifecycle-service-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\2440ef776289670e17f713d40b13b7ae\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\2440ef776289670e17f713d40b13b7ae\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\32f18e5a6fb8160187be70d19435fecd\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\32f18e5a6fb8160187be70d19435fecd\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\ce48787d16f3d3ac70d6ec547d7c67c3\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\ce48787d16f3d3ac70d6ec547d7c67c3\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\c82f599c90e848d084d08bfe684d3b13\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\c82f599c90e848d084d08bfe684d3b13\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\5550358521c9990ddb87e007e6169c3d\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\5550358521c9990ddb87e007e6169c3d\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\5d8063eba1a37ec37b8275ece45be3d1\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\5d8063eba1a37ec37b8275ece45be3d1\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\878857a3c331c3f86a255cbad335c7ff\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\878857a3c331c3f86a255cbad335c7ff\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\69cb6fa5f3f0da7f8aeee2ffceaa9948\transformed\jetified-core-ktx-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\69cb6fa5f3f0da7f8aeee2ffceaa9948\transformed\jetified-core-ktx-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\4c10fcb476db5f5985c950a6cd8d9aa2\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\4c10fcb476db5f5985c950a6cd8d9aa2\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\chara\.gradle\caches\8.13\transforms\588dbb8a5a41464d9191ab860fcecb24\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\chara\.gradle\caches\8.13\transforms\588dbb8a5a41464d9191ab860fcecb24\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\c78b3d8c1a940b2bc777d584e2f71ec9\transformed\core-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\c78b3d8c1a940b2bc777d584e2f71ec9\transformed\core-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\d47d740661305eed49edeb32b329d540\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\d47d740661305eed49edeb32b329d540\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\chara\.gradle\caches\8.13\transforms\b875524e5d23a32b51696f2027a71a7a\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\chara\.gradle\caches\8.13\transforms\b875524e5d23a32b51696f2027a71a7a\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\956dd20e852f191f61f33a3727ff1a6d\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\956dd20e852f191f61f33a3727ff1a6d\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\chara\.gradle\caches\8.13\transforms\3b7840dfeccb64ed9ef5887a9a20f06b\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\chara\.gradle\caches\8.13\transforms\3b7840dfeccb64ed9ef5887a9a20f06b\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\chara\.gradle\caches\8.13\transforms\d18c6d3cc6ea1b7b8ee1cbff4816a1d0\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\chara\.gradle\caches\8.13\transforms\d18c6d3cc6ea1b7b8ee1cbff4816a1d0\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\chara\.gradle\caches\8.13\transforms\eda85ace2c05257a4fd69cced0edb796\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\chara\.gradle\caches\8.13\transforms\eda85ace2c05257a4fd69cced0edb796\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\chara\.gradle\caches\8.13\transforms\c6f9a6e5dfed330c8628239b99123da0\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\chara\.gradle\caches\8.13\transforms\c6f9a6e5dfed330c8628239b99123da0\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\d2d860caa1baab3801640f3ff79a2a6b\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\d2d860caa1baab3801640f3ff79a2a6b\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\dfe4881f19289205f18169b1c978875f\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\dfe4881f19289205f18169b1c978875f\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\5ee0e6eb1624c646855915754c4b14ef\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\5ee0e6eb1624c646855915754c4b14ef\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\d9bec107f03b23343d68eed3870b6e2f\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\chara\.gradle\caches\8.13\transforms\d9bec107f03b23343d68eed3870b6e2f\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\0557acab12fd4c4e623dee07fd737d9d\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\0557acab12fd4c4e623dee07fd737d9d\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:26:5-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:26:22-76
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:28:5-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:28:22-74
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:31:9-39:20
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\chara\.gradle\caches\8.13\transforms\6b93cfe62f82596a55d02366b3b3e581\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\chara\.gradle\caches\8.13\transforms\6b93cfe62f82596a55d02366b3b3e581\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\2440ef776289670e17f713d40b13b7ae\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\2440ef776289670e17f713d40b13b7ae\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\chara\.gradle\caches\8.13\transforms\b875524e5d23a32b51696f2027a71a7a\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\chara\.gradle\caches\8.13\transforms\b875524e5d23a32b51696f2027a71a7a\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:35:13-31
+	android:authorities
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:33:13-68
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:32:13-67
+meta-data#androidx.work.WorkManagerInitializer
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:36:13-38:52
+	android:value
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:38:17-49
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:37:17-68
+service#androidx.work.impl.background.systemalarm.SystemAlarmService
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:41:9-46:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:44:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:45:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:46:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:43:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:42:13-88
+service#androidx.work.impl.background.systemjob.SystemJobService
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:47:9-53:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:50:13-70
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:51:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:52:13-69
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:53:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:49:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:48:13-84
+service#androidx.work.impl.foreground.SystemForegroundService
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:54:9-59:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:57:13-77
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:58:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:59:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:56:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:55:13-81
+receiver#androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:61:9-66:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:64:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:65:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:66:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:63:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:62:13-88
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:67:9-77:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:70:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:71:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:72:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:69:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:68:13-106
+intent-filter#action:name:android.intent.action.ACTION_POWER_CONNECTED+action:name:android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:73:13-76:29
+action#android.intent.action.ACTION_POWER_CONNECTED
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:74:17-87
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:74:25-84
+action#android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:75:17-90
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:75:25-87
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:78:9-88:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:81:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:82:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:83:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:80:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:79:13-104
+intent-filter#action:name:android.intent.action.BATTERY_LOW+action:name:android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:84:13-87:29
+action#android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:85:17-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:85:25-74
+action#android.intent.action.BATTERY_LOW
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:86:17-76
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:86:25-73
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:89:9-99:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:92:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:93:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:94:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:91:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:90:13-104
+intent-filter#action:name:android.intent.action.DEVICE_STORAGE_LOW+action:name:android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:95:13-98:29
+action#android.intent.action.DEVICE_STORAGE_LOW
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:96:17-83
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:96:25-80
+action#android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:97:17-82
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:97:25-79
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:100:9-109:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:103:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:104:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:105:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:102:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:101:13-103
+intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:106:13-108:29
+action#android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:107:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:107:25-76
+receiver#androidx.work.impl.background.systemalarm.RescheduleReceiver
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:110:9-121:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:113:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:114:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:115:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:112:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:111:13-88
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:116:13-120:29
+action#android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:118:17-73
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:118:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:119:17-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:119:25-78
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:122:9-131:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:125:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:126:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:127:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:124:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:123:13-99
+intent-filter#action:name:androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:128:13-130:29
+action#androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:129:17-98
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:129:25-95
+receiver#androidx.work.impl.diagnostics.DiagnosticsReceiver
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:132:9-142:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:135:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:136:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:137:13-57
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:138:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:134:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:133:13-78
+intent-filter#action:name:androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:139:13-141:29
+action#androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:140:17-88
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:140:25-85
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\a13067a53daf843bcfb813f92026444f\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\a13067a53daf843bcfb813f92026444f\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\a13067a53daf843bcfb813f92026444f\transformed\room-runtime-2.6.1\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\a13067a53daf843bcfb813f92026444f\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\a13067a53daf843bcfb813f92026444f\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\chara\.gradle\caches\8.13\transforms\6b93cfe62f82596a55d02366b3b3e581\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\chara\.gradle\caches\8.13\transforms\6b93cfe62f82596a55d02366b3b3e581\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\chara\.gradle\caches\8.13\transforms\6b93cfe62f82596a55d02366b3b3e581\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\2440ef776289670e17f713d40b13b7ae\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\2440ef776289670e17f713d40b13b7ae\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\chara\.gradle\caches\8.13\transforms\2440ef776289670e17f713d40b13b7ae\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\c78b3d8c1a940b2bc777d584e2f71ec9\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\c78b3d8c1a940b2bc777d584e2f71ec9\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\c78b3d8c1a940b2bc777d584e2f71ec9\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+permission#com.example.studyplanner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\c78b3d8c1a940b2bc777d584e2f71ec9\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\c78b3d8c1a940b2bc777d584e2f71ec9\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\c78b3d8c1a940b2bc777d584e2f71ec9\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\c78b3d8c1a940b2bc777d584e2f71ec9\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\c78b3d8c1a940b2bc777d584e2f71ec9\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.studyplanner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\c78b3d8c1a940b2bc777d584e2f71ec9\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\c78b3d8c1a940b2bc777d584e2f71ec9\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chara\.gradle\caches\8.13\transforms\6e3e55971d600bebc298ddd5a9ef359a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
