@@ -1,158 +1,190 @@
 [
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\drawable_gradient_background.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\drawable\\gradient_background.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/font_modern_minimal_font.ttf.flat",
+        "source": "com.example.studyplanner.app-main-39:/font/modern_minimal_font.ttf"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\mipmap-mdpi_ic_launcher_foreground.webp.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\mipmap-mdpi\\ic_launcher_foreground.webp"
+        "merged": "com.example.studyplanner.app-debug-37:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.studyplanner.app-main-39:/mipmap-xhdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\mipmap-xxhdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\mipmap-xxhdpi\\ic_launcher.webp"
+        "merged": "com.example.studyplanner.app-debug-37:/layout_item_task.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/layout/item_task.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\mipmap-hdpi_ic_launcher_foreground.webp.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\mipmap-hdpi\\ic_launcher_foreground.webp"
+        "merged": "com.example.studyplanner.app-debug-37:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.studyplanner.app-main-39:/mipmap-xxhdpi/ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\drawable_ic_clock.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\drawable\\ic_clock.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/layout_dialog_calendar.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/layout/dialog_calendar.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\mipmap-xhdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\mipmap-xhdpi\\ic_launcher.webp"
+        "merged": "com.example.studyplanner.app-debug-37:/layout_item_scheduled_session.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/layout/item_scheduled_session.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\drawable_ic_add.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\drawable\\ic_add.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.studyplanner.app-main-39:/mipmap-mdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\layout_activity_edit_task.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\layout\\activity_edit_task.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.studyplanner.app-main-39:/mipmap-xhdpi/ic_launcher_foreground.webp"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\layout_item_scheduled_session.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\layout\\item_scheduled_session.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/layout_item_calendar_day.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/layout/item_calendar_day.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\font_modern_minimal_font.ttf.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\font\\modern_minimal_font.ttf"
+        "merged": "com.example.studyplanner.app-debug-37:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/drawable/ic_launcher_background.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\drawable_ic_launcher_foreground.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\drawable\\ic_launcher_foreground.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/drawable_ic_study_icon.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/drawable/ic_study_icon.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\drawable_ic_list.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\drawable\\ic_list.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/anim_fade_in.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/anim/fade_in.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\layout_activity_free_time.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\layout\\activity_free_time.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/layout_activity_free_time.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/layout/activity_free_time.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+        "merged": "com.example.studyplanner.app-debug-37:/layout_activity_main.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/layout/activity_main.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/drawable_status_background.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/drawable/status_background.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\drawable_ic_schedule.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\drawable\\ic_schedule.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/layout_activity_schedule.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/layout/activity_schedule.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\mipmap-xxxhdpi\\ic_launcher_foreground.webp"
+        "merged": "com.example.studyplanner.app-debug-37:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/mipmap-anydpi-v26/ic_launcher.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\layout_item_task.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\layout\\item_task.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/mipmap-anydpi-v26/ic_launcher_round.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\anim_fade_in.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\anim\\fade_in.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/drawable/ic_launcher_foreground.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\mipmap-hdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\mipmap-hdpi\\ic_launcher_round.webp"
+        "merged": "com.example.studyplanner.app-debug-37:/drawable_ic_list.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/drawable/ic_list.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\mipmap-mdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\mipmap-mdpi\\ic_launcher_round.webp"
+        "merged": "com.example.studyplanner.app-debug-37:/drawable_ic_clock.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/drawable/ic_clock.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\mipmap-xxxhdpi\\ic_launcher.webp"
+        "merged": "com.example.studyplanner.app-debug-37:/drawable_task_indicator_circle.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/drawable/task_indicator_circle.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\layout_activity_add_task.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\layout\\activity_add_task.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.studyplanner.app-main-39:/mipmap-hdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\mipmap-xhdpi_ic_launcher_foreground.webp.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\mipmap-xhdpi\\ic_launcher_foreground.webp"
+        "merged": "com.example.studyplanner.app-debug-37:/drawable_ic_schedule.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/drawable/ic_schedule.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\mipmap-hdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\mipmap-hdpi\\ic_launcher.webp"
+        "merged": "com.example.studyplanner.app-debug-37:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.studyplanner.app-main-39:/mipmap-xxhdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\layout_activity_splash.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\layout\\activity_splash.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.studyplanner.app-main-39:/mipmap-mdpi/ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+        "merged": "com.example.studyplanner.app-debug-37:/drawable_calendar_selected_background.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/drawable/calendar_selected_background.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\layout_activity_schedule.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\layout\\activity_schedule.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/drawable_calendar_today_background.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/drawable/calendar_today_background.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\drawable_ic_launcher_background.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\drawable\\ic_launcher_background.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/drawable_ic_auto_schedule.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/drawable/ic_auto_schedule.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\mipmap-xhdpi\\ic_launcher_round.webp"
+        "merged": "com.example.studyplanner.app-debug-37:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.studyplanner.app-main-39:/mipmap-xxhdpi/ic_launcher_foreground.webp"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\mipmap-xxhdpi\\ic_launcher_foreground.webp"
+        "merged": "com.example.studyplanner.app-debug-37:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.studyplanner.app-main-39:/mipmap-xxxhdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\drawable_ic_auto_schedule.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\drawable\\ic_auto_schedule.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.studyplanner.app-main-39:/mipmap-hdpi/ic_launcher_foreground.webp"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\drawable_ic_check.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\drawable\\ic_check.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/drawable_ic_add.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/drawable/ic_add.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\layout_activity_main.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\layout\\activity_main.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.studyplanner.app-main-39:/mipmap-mdpi/ic_launcher_foreground.webp"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\layout_item_free_time.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\layout\\item_free_time.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.studyplanner.app-main-39:/mipmap-xxxhdpi/ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\drawable_ic_study_icon.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\drawable\\ic_study_icon.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/drawable_gradient_background.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/drawable/gradient_background.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\mipmap-anydpi-v26\\ic_launcher.xml"
+        "merged": "com.example.studyplanner.app-debug-37:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.studyplanner.app-main-39:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.studyplanner.app-debug-37:/layout_activity_splash.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.example.studyplanner.app-debug-37:/drawable_calendar_day_background.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/drawable/calendar_day_background.xml"
+    },
+    {
+        "merged": "com.example.studyplanner.app-debug-37:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.studyplanner.app-main-39:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.studyplanner.app-debug-37:/layout_item_task_detail.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/layout/item_task_detail.xml"
+    },
+    {
+        "merged": "com.example.studyplanner.app-debug-37:/drawable_dialog_background.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/drawable/dialog_background.xml"
+    },
+    {
+        "merged": "com.example.studyplanner.app-debug-37:/layout_activity_add_task.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/layout/activity_add_task.xml"
+    },
+    {
+        "merged": "com.example.studyplanner.app-debug-37:/drawable_ic_check.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/drawable/ic_check.xml"
+    },
+    {
+        "merged": "com.example.studyplanner.app-debug-37:/layout_item_free_time.xml.flat",
+        "source": "com.example.studyplanner.app-main-39:/layout/item_free_time.xml"
     },
     {
         "merged": "com.example.studyplanner.app-debug-37:/layout_activity_edit_task.xml.flat",
         "source": "com.example.studyplanner.app-main-39:/layout/activity_edit_task.xml"
     },
     {
-        "merged": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-debug-37:\\mipmap-mdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\chara\\.gradle\\daemon\\8.13\\com.example.studyplanner.app-main-39:\\mipmap-mdpi\\ic_launcher.webp"
+        "merged": "com.example.studyplanner.app-debug-37:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.studyplanner.app-main-39:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
     }
 ]

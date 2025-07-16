@@ -22,6 +22,12 @@
 
     <!-- ✅ Permission for vibration in notifications -->
     <uses-permission android:name="android.permission.VIBRATE" />
+
+    <!-- ✅ NEW: Permission for exact alarms (Android 12+) -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+
+    <!-- ✅ NEW: Permission for alarms while in doze mode -->
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
 
@@ -40,7 +46,6 @@
         android:label="Study Planner"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:testOnly="true"
         android:theme="@style/Base.Theme.StudyPlannerApp" >
         <activity
             android:name="com.example.studyplanner.SplashActivity"
@@ -82,6 +87,12 @@
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </receiver>
+
+        <!-- ✅ NEW: AlarmManager receiver for reliable notifications -->
+        <receiver
+            android:name="com.example.studyplanner.AlarmReminderReceiver"
+            android:enabled="true"
+            android:exported="false" />
 
         <provider
             android:name="androidx.startup.InitializationProvider"

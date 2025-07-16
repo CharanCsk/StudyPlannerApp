@@ -17,7 +17,6 @@ import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
-import androidx.room.Room;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -36,32 +35,54 @@ public class MainActivity extends AppCompatActivity {
     private Button allBtn;
     private Button completedBtn;
     private Button pendingBtn;
+    private Button calendarBtn;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-        recyclerView = findViewById(R.id.recyclerView);
-        recyclerView.setLayoutManager(new LinearLayoutManager(this));
-
-        db = AppDatabase.getInstance(getApplicationContext());
-
-        adapter = new TaskAdapter(this, taskList);
-        recyclerView.setAdapter(adapter);
-
+        initializeViews();
+        setupDatabase();
+        setupRecyclerView();
+        setupFilterButtons();
         loadTasks();
+        checkBatteryOptimization();
+    }
 
+    private void initializeViews() {
+        recyclerView = findViewById(R.id.recyclerView);
         allBtn = findViewById(R.id.filterAll);
         completedBtn = findViewById(R.id.filterCompleted);
         pendingBtn = findViewById(R.id.filterPending);
+        calendarBtn = findViewById(R.id.calendarButton);
+    }
 
+    private void setupDatabase() {
+        db = AppDatabase.getInstance(getApplicationContext());
+    }
+
+    private void setupRecyclerView() {
+        recyclerView.setLayoutManager(new LinearLayoutManager(this));
+        adapter = new TaskAdapter(this, taskList);
+        recyclerView.setAdapter(adapter);
+    }
+
+    private void setupFilterButtons() {
         allBtn.setOnClickListener(v -> filterTasks(FilterType.ALL));
         completedBtn.setOnClickListener(v -> filterTasks(FilterType.COMPLETED));
         pendingBtn.setOnClickListener(v -> filterTasks(FilterType.PENDING));
+        calendarBtn.setOnClickListener(v -> openCalendarDialog());
+    }
 
-        // Check battery optimization for better background notifications
-        checkBatteryOptimization();
+    private void openCalendarDialog() {
+        databaseExecutor.execute(() -> {
+            List<Task> allTasks = db.taskDao().getAllTasks();
+            mainThreadHandler.post(() -> {
+                CalendarDialog calendarDialog = new CalendarDialog(this, allTasks);
+                calendarDialog.show();
+            });
+        });
     }
 
     private enum FilterType {
@@ -121,7 +142,6 @@ public class MainActivity extends AppCompatActivity {
 
     private void checkBatteryOptimization() {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-            // Only show once per app install
             SharedPreferences prefs = getSharedPreferences("StudyPlannerPrefs", MODE_PRIVATE);
             boolean hasShownBatteryDialog = prefs.getBoolean("has_shown_battery_dialog", false);
 
@@ -131,8 +151,6 @@ public class MainActivity extends AppCompatActivity {
 
                 if (!pm.isIgnoringBatteryOptimizations(packageName)) {
                     showBatteryOptimizationDialog();
-
-                    // Mark as shown
                     prefs.edit().putBoolean("has_shown_battery_dialog", true).apply();
                 }
             }

@@ -56,6 +56,24 @@
             </LinearLayout>
         </androidx.cardview.widget.CardView>
 
+        <!-- Calendar Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/calendarButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="📅 View Calendar"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/accent_color"
+            android:layout_marginBottom="16dp"
+            android:elevation="4dp"
+            app:cornerRadius="12dp"
+            app:iconGravity="textStart"
+            app:iconSize="24dp"
+            app:iconTint="@android:color/white"
+            app:rippleColor="@color/accent_color_light"/>
+
         <com.google.android.material.button.MaterialButton
             android:id="@+id/button_add_task"
             android:layout_width="match_parent"

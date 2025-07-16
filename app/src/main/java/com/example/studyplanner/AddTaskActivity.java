@@ -130,9 +130,10 @@ public class AddTaskActivity extends AppCompatActivity {
                             int reminderHourToUse = (reminderHour >= 0) ? reminderHour : 8;
                             int reminderMinuteToUse = (reminderMinute >= 0) ? reminderMinute : 0;
 
-                            ReminderUtils.scheduleDailyReminder(getApplicationContext(), task, reminderHourToUse, reminderMinuteToUse);
+                            // ✅ CHANGED: Use AlarmManager instead of WorkManager
+                            AlarmReminderUtils.scheduleAlarmReminder(getApplicationContext(), task, reminderHourToUse, reminderMinuteToUse);
 
-                            Log.d("AddTaskActivity", "Reminder scheduled for " +
+                            Log.d("AddTaskActivity", "Alarm reminder scheduled for " +
                                     String.format("%02d:%02d", reminderHourToUse, reminderMinuteToUse));
 
                             String reminderMsg = (reminderHour >= 0) ?

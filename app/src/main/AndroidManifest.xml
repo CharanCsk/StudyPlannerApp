@@ -16,6 +16,12 @@
     <!-- ✅ Permission for vibration in notifications -->
     <uses-permission android:name="android.permission.VIBRATE" />
 
+    <!-- ✅ NEW: Permission for exact alarms (Android 12+) -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+
+    <!-- ✅ NEW: Permission for alarms while in doze mode -->
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+
     <application
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
@@ -49,6 +55,11 @@
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </receiver>
+
+        <!-- ✅ NEW: AlarmManager receiver for reliable notifications -->
+        <receiver android:name=".AlarmReminderReceiver"
+            android:enabled="true"
+            android:exported="false" />
 
     </application>
 

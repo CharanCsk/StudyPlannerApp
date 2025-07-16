@@ -172,14 +172,16 @@ public class EditTaskActivity extends AppCompatActivity {
 
                 runOnUiThread(() -> {
                     try {
-                        ReminderUtils.cancelTaskReminders(getApplicationContext(), (int) currentTask.id);
-                        Log.d("EditTaskActivity", "Cancelled old reminders for task: " + currentTask.id);
+                        // ✅ CHANGED: Use AlarmManager instead of WorkManager
+                        AlarmReminderUtils.cancelAlarmReminders(getApplicationContext(), (int) currentTask.id);
+                        Log.d("EditTaskActivity", "Cancelled old alarm reminders for task: " + currentTask.id);
 
                         if (!currentTask.isCompleted) {
                             int reminderHourToUse = (reminderHour >= 0) ? reminderHour : 8;
                             int reminderMinuteToUse = (reminderMinute >= 0) ? reminderMinute : 0;
 
-                            ReminderUtils.scheduleDailyReminder(getApplicationContext(), currentTask, reminderHourToUse, reminderMinuteToUse);
+                            // ✅ CHANGED: Use AlarmManager instead of WorkManager
+                            AlarmReminderUtils.scheduleAlarmReminder(getApplicationContext(), currentTask, reminderHourToUse, reminderMinuteToUse);
 
                             String reminderMsg = (reminderHour >= 0) ?
                                     "Task updated with reminder at " + String.format("%02d:%02d", reminderHourToUse, reminderMinuteToUse) :

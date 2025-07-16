@@ -31,6 +31,9 @@ public final class ActivityMainBinding implements ViewBinding {
   public final MaterialButton buttonSchedule;
 
   @NonNull
+  public final MaterialButton calendarButton;
+
+  @NonNull
   public final MaterialButton filterAll;
 
   @NonNull
@@ -47,13 +50,14 @@ public final class ActivityMainBinding implements ViewBinding {
 
   private ActivityMainBinding(@NonNull ScrollView rootView, @NonNull MaterialButton buttonAddTask,
       @NonNull MaterialButton buttonFreeTime, @NonNull MaterialButton buttonSchedule,
-      @NonNull MaterialButton filterAll, @NonNull MaterialButton filterCompleted,
-      @NonNull MaterialButton filterPending, @NonNull TextView helloText,
-      @NonNull RecyclerView recyclerView) {
+      @NonNull MaterialButton calendarButton, @NonNull MaterialButton filterAll,
+      @NonNull MaterialButton filterCompleted, @NonNull MaterialButton filterPending,
+      @NonNull TextView helloText, @NonNull RecyclerView recyclerView) {
     this.rootView = rootView;
     this.buttonAddTask = buttonAddTask;
     this.buttonFreeTime = buttonFreeTime;
     this.buttonSchedule = buttonSchedule;
+    this.calendarButton = calendarButton;
     this.filterAll = filterAll;
     this.filterCompleted = filterCompleted;
     this.filterPending = filterPending;
@@ -106,6 +110,12 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.calendarButton;
+      MaterialButton calendarButton = ViewBindings.findChildViewById(rootView, id);
+      if (calendarButton == null) {
+        break missingId;
+      }
+
       id = R.id.filterAll;
       MaterialButton filterAll = ViewBindings.findChildViewById(rootView, id);
       if (filterAll == null) {
@@ -137,7 +147,8 @@ public final class ActivityMainBinding implements ViewBinding {
       }
 
       return new ActivityMainBinding((ScrollView) rootView, buttonAddTask, buttonFreeTime,
-          buttonSchedule, filterAll, filterCompleted, filterPending, helloText, recyclerView);
+          buttonSchedule, calendarButton, filterAll, filterCompleted, filterPending, helloText,
+          recyclerView);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));
