@@ -40,7 +40,6 @@ public class ScheduleActivity extends AppCompatActivity {
         scheduleRecyclerView.setAdapter(scheduleAdapter);
         Log.d(TAG, "onCreate: RecyclerView and Adapter initialized");
 
-        // ✅ Use ScheduleGenerator instead of custom logic
         ScheduleGenerator generator = new ScheduleGenerator(this);
         generator.generateSchedule(() -> {
             databaseExecutor.execute(() -> {
@@ -62,23 +61,18 @@ public class ScheduleActivity extends AppCompatActivity {
         });
     }
 
-    // ✅ ADDED: Refresh schedule when returning to this activity
     @Override
     protected void onResume() {
         super.onResume();
         Log.d(TAG, "onResume: Refreshing schedule data");
-        // Refresh the schedule when returning to this activity
-        // This will reload the scheduled sessions from the database
         loadScheduledSessions();
     }
 
-    // ✅ ADDED: Method to reload the schedule
     private void loadScheduledSessions() {
         databaseExecutor.execute(() -> {
             try {
                 List<ScheduledStudySession> sessions = db.scheduleDao().getAllScheduledSessions();
 
-                // Build task map
                 Map<Long, Task> taskMap = new HashMap<>();
                 for (ScheduledStudySession session : sessions) {
                     if (!taskMap.containsKey(session.taskId)) {

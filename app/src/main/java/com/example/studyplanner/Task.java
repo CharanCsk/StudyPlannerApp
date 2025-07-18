@@ -16,7 +16,7 @@ public class Task {
     @ColumnInfo(name = "dueDate")
     public String dueDate;
 
-    @ColumnInfo(name = "dueTime")  // ✅ NEW FIELD for time only (e.g., 08:00)
+    @ColumnInfo(name = "dueTime")
     public String dueTime;
 
     public boolean isCompleted;

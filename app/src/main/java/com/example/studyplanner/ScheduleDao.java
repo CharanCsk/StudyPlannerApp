@@ -19,6 +19,5 @@ public interface ScheduleDao {
     List<ScheduledStudySession> getAllScheduledSessions();
 
     @Query("DELETE FROM scheduled_sessions")
-    void deleteAllSessions(); // ✅ used by ScheduleGenerator
-
+    void deleteAllSessions();
 }

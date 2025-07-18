@@ -26,6 +26,6 @@ public class SplashActivity extends Activity {
         new Handler().postDelayed(() -> {
             startActivity(new Intent(SplashActivity.this, MainActivity.class));
             finish();
-        }, 2000); // 2 seconds
+        }, 2000);
     }
 }

@@ -76,7 +76,7 @@ public abstract class AppDatabase extends RoomDatabase {
                                     MIGRATION_3_4,
                                     MIGRATION_4_5
                             )
-                            .allowMainThreadQueries()  // ✅ ADDED THIS LINE
+                            .allowMainThreadQueries()
                             .fallbackToDestructiveMigration()
                             .build();
                 }

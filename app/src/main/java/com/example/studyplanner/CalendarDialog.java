@@ -25,7 +25,6 @@ public class CalendarDialog extends Dialog implements CalendarAdapter.OnDateSele
     private Calendar currentCalendar;
     private List<Task> allTasks;
 
-    // Selected date task display
     private LinearLayout selectedDateSection;
     private TextView tvSelectedDate;
     private RecyclerView selectedDateTasksRecyclerView;
@@ -44,7 +43,6 @@ public class CalendarDialog extends Dialog implements CalendarAdapter.OnDateSele
         requestWindowFeature(Window.FEATURE_NO_TITLE);
         setContentView(R.layout.dialog_calendar);
 
-        // Make dialog wider and responsive
         Window window = getWindow();
         if (window != null) {
             WindowManager.LayoutParams params = window.getAttributes();
@@ -77,7 +75,6 @@ public class CalendarDialog extends Dialog implements CalendarAdapter.OnDateSele
 
             Log.d(TAG, "All views found successfully");
 
-            // Check if any views are null
             if (calendarRecyclerView == null) Log.e(TAG, "calendarRecyclerView is null!");
             if (tvCurrentMonth == null) Log.e(TAG, "tvCurrentMonth is null!");
             if (btnPrevMonth == null) Log.e(TAG, "btnPrevMonth is null!");
@@ -98,13 +95,11 @@ public class CalendarDialog extends Dialog implements CalendarAdapter.OnDateSele
         currentCalendar = Calendar.getInstance();
         Log.d(TAG, "Current calendar: " + CalendarUtils.getMonthYearString(currentCalendar));
 
-        // Setup calendar grid (7 columns for days of week)
         calendarRecyclerView.setLayoutManager(new GridLayoutManager(getContext(), 7));
         calendarAdapter = new CalendarAdapter(getContext(), this);
         calendarRecyclerView.setAdapter(calendarAdapter);
         Log.d(TAG, "Calendar RecyclerView setup complete");
 
-        // Setup task details recycler
         selectedDateTasksRecyclerView.setLayoutManager(new LinearLayoutManager(getContext()));
         taskDetailsAdapter = new TaskDetailsAdapter(getContext());
         selectedDateTasksRecyclerView.setAdapter(taskDetailsAdapter);
@@ -147,7 +142,6 @@ public class CalendarDialog extends Dialog implements CalendarAdapter.OnDateSele
             calendarAdapter.updateCalendar(currentCalendar, allTasks);
             Log.d(TAG, "Calendar adapter updated");
 
-            // Hide selected date section when month changes
             selectedDateSection.setVisibility(View.GONE);
             Log.d(TAG, "Selected date section hidden");
 

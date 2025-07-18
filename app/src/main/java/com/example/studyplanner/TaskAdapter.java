@@ -14,6 +14,7 @@ import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
+import androidx.work.WorkManager;
 
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
@@ -34,7 +35,6 @@ public class TaskAdapter extends RecyclerView.Adapter<TaskAdapter.TaskViewHolder
     public TaskAdapter(Context context, List<Task> taskList) {
         this.taskList = taskList;
         this.context = context;
-        // ✅ FIXED: Use singleton instance instead of creating new database
         this.db = AppDatabase.getInstance(context.getApplicationContext());
     }
 
@@ -92,29 +92,35 @@ public class TaskAdapter extends RecyclerView.Adapter<TaskAdapter.TaskViewHolder
             if (currentPosition != RecyclerView.NO_POSITION && currentPosition < taskList.size()) {
                 Task taskToDelete = taskList.get(currentPosition);
 
-                // ✅ ENHANCED: Add logging to track deletion
                 Log.d(TAG, "Deleting task: " + taskToDelete.title + " (ID: " + taskToDelete.id + ")");
 
                 databaseExecutor.execute(() -> {
                     try {
-                        // ✅ This will delete both task and its scheduled sessions
+                        Log.d(TAG, "Canceling WorkManager jobs for task ID: " + taskToDelete.id);
+                        WorkManager workManager = WorkManager.getInstance(context);
+                        workManager.cancelAllWorkByTag("task_" + taskToDelete.id);
+                        workManager.cancelAllWorkByTag("study_reminder");
+
+                        Log.d(TAG, "Canceling alarm reminders for task ID: " + taskToDelete.id);
+                        AlarmReminderUtils.cancelAlarmReminders(context, taskToDelete.id);
+
                         db.taskDao().deleteTaskAndScheduledSessions(taskToDelete);
-                        Log.d(TAG, "✓ Task and scheduled sessions deleted successfully");
+                        Log.d(TAG, "Task and scheduled sessions deleted successfully");
+                        Log.d(TAG, "All notifications and reminders canceled successfully");
 
                         mainThreadHandler.post(() -> {
                             int pos = holder.getAdapterPosition();
                             if (pos != RecyclerView.NO_POSITION && pos < taskList.size()) {
                                 taskList.remove(pos);
                                 notifyItemRemoved(pos);
-                                Log.d(TAG, "✓ Task removed from adapter");
+                                Log.d(TAG, "Task removed from adapter");
                             } else {
-                                // Fallback: refresh entire list
                                 notifyDataSetChanged();
-                                Log.d(TAG, "✓ Adapter refreshed (fallback)");
+                                Log.d(TAG, "Adapter refreshed (fallback)");
                             }
                         });
                     } catch (Exception e) {
-                        Log.e(TAG, "✗ Error deleting task: " + e.getMessage());
+                        Log.e(TAG, "Error deleting task: " + e.getMessage());
                         e.printStackTrace();
                     }
                 });

@@ -54,7 +54,7 @@ public class FreeTimeActivity extends AppCompatActivity {
         editTextToTime = findViewById(R.id.editTextToTime);
         spinnerDayOfWeek = findViewById(R.id.spinnerDayOfWeek);
         buttonAddFreeSlot = findViewById(R.id.buttonAddFreeSlot);
-        buttonDeleteAllFreeSlots = findViewById(R.id.buttonDeleteAllFreeSlots); // new button
+        buttonDeleteAllFreeSlots = findViewById(R.id.buttonDeleteAllFreeSlots);
         recyclerViewFreeSlots = findViewById(R.id.recyclerViewFreeSlots);
 
         setupSpinner();
@@ -62,7 +62,7 @@ public class FreeTimeActivity extends AppCompatActivity {
         setupTimePickers();
 
         buttonAddFreeSlot.setOnClickListener(v -> addFreeTimeSlot());
-        buttonDeleteAllFreeSlots.setOnClickListener(v -> deleteAllFreeTimeSlots()); // handle click
+        buttonDeleteAllFreeSlots.setOnClickListener(v -> deleteAllFreeTimeSlots());
 
         loadFreeSlots();
     }

@@ -20,7 +20,6 @@ public interface TaskDao {
     @Insert
     void insert(Task task);
 
-    // ✅ NEW: Insert method that returns the generated ID
     @Insert
     long insertAndReturnId(Task task);
 
@@ -33,15 +32,12 @@ public interface TaskDao {
     @Query("SELECT * FROM tasks WHERE isScheduled = 0 AND durationMinutes > 0 ORDER BY dueDate ASC")
     List<Task> getUnscheduledTasksSortedByDeadline();
 
-    // ✅ NEW: Get active tasks with due dates for reminder rescheduling
     @Query("SELECT * FROM tasks WHERE isCompleted = 0 AND dueDate IS NOT NULL")
     List<Task> getActiveTasksWithDueDates();
 
-    // ✅ Corrected table name
     @Query("DELETE FROM scheduled_sessions WHERE taskId = :taskId")
     void deleteScheduledSessionsForTask(long taskId);
 
-    // ✅ Transactionally delete task and its schedule
     @Transaction
     default void deleteTaskAndScheduledSessions(Task task) {
         deleteScheduledSessionsForTask(task.id);

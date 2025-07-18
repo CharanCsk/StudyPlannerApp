@@ -34,10 +34,8 @@ public class ScheduleGenerator {
 
             db.scheduleDao().deleteAllSessions();
 
-            // ✅ RESET ALL TASKS' isScheduled FLAG
             List<Task> allTasks = db.taskDao().getAllTasks();
 
-// ADD THESE DEBUG LINES:
             Log.d(TAG, "=== ALL TASKS DEBUG ===");
             Log.d(TAG, "Total tasks in database: " + allTasks.size());
             for (Task task : allTasks) {
@@ -51,7 +49,6 @@ public class ScheduleGenerator {
                 db.taskDao().update(task);
             }
 
-            // ✅ NOW FETCH UNSCHEDULED TASKS PROPERLY
             List<Task> unscheduledTasks = db.taskDao().getUnscheduledTasksSortedByDeadline();
             Log.d(TAG, "Tasks found with durationMinutes > 0: " + unscheduledTasks.size());
 

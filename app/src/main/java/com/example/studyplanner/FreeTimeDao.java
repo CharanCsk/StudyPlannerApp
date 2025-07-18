@@ -1,7 +1,7 @@
 package com.example.studyplanner;
 
 import androidx.room.Dao;
-import androidx.room.Delete; // Import the @Delete annotation
+import androidx.room.Delete;
 import androidx.room.Insert;
 import androidx.room.Query;
 import java.util.List;
@@ -17,7 +17,6 @@ public interface FreeTimeDao {
     @Query("DELETE FROM free_time_slots")
     void deleteAll();
 
-    // *** ADDED METHOD TO DELETE A SINGLE FreeTime OBJECT ***
     @Delete
     void delete(FreeTime freeTime);
 }

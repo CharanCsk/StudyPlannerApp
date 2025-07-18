@@ -20,14 +20,12 @@ public class AlarmReminderReceiver extends BroadcastReceiver {
             return;
         }
 
-        // Check if task is still active in background thread
         new Thread(() -> {
             try {
                 AppDatabase db = AppDatabase.getInstance(context);
                 Task task = db.taskDao().getTaskById(taskId);
 
                 if (task != null && !task.isCompleted) {
-                    // Show notification directly
                     NotificationHelper.showTaskReminder(context, taskTitle, taskId);
                     Log.d(TAG, "Notification shown for active task: " + taskTitle);
                 } else {
@@ -35,7 +33,6 @@ public class AlarmReminderReceiver extends BroadcastReceiver {
                 }
             } catch (Exception e) {
                 Log.e(TAG, "Error checking task status for: " + taskTitle, e);
-                // Show notification anyway if database check fails
                 NotificationHelper.showTaskReminder(context, taskTitle, taskId);
             }
         }).start();

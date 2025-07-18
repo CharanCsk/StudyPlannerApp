@@ -46,7 +46,6 @@ public class TaskDetailsAdapter extends RecyclerView.Adapter<TaskDetailsAdapter.
         holder.taskTitle.setText("📝 " + task.title);
         holder.taskSubject.setText("📚 " + task.subject);
 
-        // Extract time from dueDate (format: "yyyy-MM-dd HH:mm" or just "yyyy-MM-dd")
         String timeOnly = "No time set";
         if (task.dueDate != null && task.dueDate.contains(" ")) {
             String[] parts = task.dueDate.split(" ");
@@ -54,14 +53,12 @@ public class TaskDetailsAdapter extends RecyclerView.Adapter<TaskDetailsAdapter.
                 timeOnly = parts[1];
             }
         } else if (task.dueTime != null && !task.dueTime.isEmpty()) {
-            // Use dueTime field if available
             timeOnly = task.dueTime;
         }
         holder.taskTime.setText("⏰ Due: " + timeOnly);
 
         holder.taskDuration.setText("🕒 Duration: " + task.durationMinutes + " minutes");
 
-        // Status indicator
         if (task.isCompleted) {
             holder.taskStatus.setText("✅ Completed");
             holder.taskStatus.setTextColor(context.getResources().getColor(android.R.color.holo_green_dark));

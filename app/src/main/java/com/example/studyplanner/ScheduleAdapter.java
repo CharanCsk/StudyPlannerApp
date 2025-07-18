@@ -49,11 +49,9 @@ public class ScheduleAdapter extends RecyclerView.Adapter<ScheduleAdapter.Schedu
         }
         ScheduledStudySession session = scheduledSessions.get(position);
 
-        // Set day and time separately
         holder.dayTextView.setText(session.day);
         holder.timeTextView.setText(session.startTime + " - " + session.endTime);
 
-        // Set task title
         if (taskMap != null && taskMap.containsKey(session.taskId)) {
             Task task = taskMap.get(session.taskId);
             if (task != null) {

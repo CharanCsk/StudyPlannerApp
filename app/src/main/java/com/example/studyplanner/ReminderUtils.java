@@ -26,7 +26,6 @@ public class ReminderUtils {
     public static void scheduleDailyReminder(Context context, Task task, int hour, int minute) {
         Log.d(TAG, "Scheduling reminders for task: " + task.title + " at " + hour + ":" + minute);
 
-        // Cancel any existing reminders for this task first
         cancelTaskReminders(context, (int) task.id);
 
         Data data = new Data.Builder()
@@ -71,10 +70,8 @@ public class ReminderUtils {
                 continue;
             }
 
-            // Create unique work name for each reminder
             String workName = "reminder_task_" + task.id + "_day_" + i;
 
-            // Enhanced constraints for better background execution
             Constraints constraints = new Constraints.Builder()
                     .setRequiredNetworkType(NetworkType.NOT_REQUIRED)
                     .setRequiresBatteryNotLow(false)
@@ -93,7 +90,6 @@ public class ReminderUtils {
                             OneTimeWorkRequest.MIN_BACKOFF_MILLIS, TimeUnit.MILLISECONDS)
                     .build();
 
-            // Use unique work to avoid duplicates
             WorkManager.getInstance(context).enqueueUniqueWork(
                     workName,
                     ExistingWorkPolicy.REPLACE,
@@ -107,34 +103,28 @@ public class ReminderUtils {
 
         Log.d(TAG, "Total reminders scheduled: " + scheduledCount);
 
-        // Log WorkManager state for debugging
         logWorkManagerState(context);
     }
 
-    // Method to cancel all reminders for a specific task
     public static void cancelTaskReminders(Context context, long taskId) {
         WorkManager.getInstance(context).cancelAllWorkByTag("task_" + taskId);
         Log.d(TAG, "Cancelled all reminders for task ID: " + taskId);
     }
 
-    // Overloaded method for int taskId (for compatibility)
     public static void cancelTaskReminders(Context context, int taskId) {
         WorkManager.getInstance(context).cancelAllWorkByTag("task_" + taskId);
         Log.d(TAG, "Cancelled all reminders for task ID: " + taskId);
     }
 
-    // Overloaded method that matches what BootReceiver expects
     public static void scheduleDailyReminder(Context context, String taskTitle, String dueDate, int hour, int minute) {
-        // Create a temporary task object for the existing method
         Task tempTask = new Task();
         tempTask.title = taskTitle;
         tempTask.dueDate = dueDate;
-        tempTask.id = taskTitle.hashCode(); // Use title hash as ID for boot receiver
+        tempTask.id = taskTitle.hashCode();
 
         scheduleDailyReminder(context, tempTask, hour, minute);
     }
 
-    // Enhanced logging for debugging background execution
     private static void logWorkManagerState(Context context) {
         try {
             WorkManager workManager = WorkManager.getInstance(context);
@@ -156,7 +146,6 @@ public class ReminderUtils {
         }
     }
 
-    // Method to check if reminders are working properly
     public static void checkReminderStatus(Context context) {
         try {
             WorkManager workManager = WorkManager.getInstance(context);

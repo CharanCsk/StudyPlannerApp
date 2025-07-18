@@ -37,21 +37,29 @@ public class ReminderWorker extends Worker {
 
             Log.d(TAG, "Processing reminder for task: " + taskTitle + " (ID: " + taskId + ")");
 
-            // Check if task still exists and is not completed
             try {
                 AppDatabase db = AppDatabase.getInstance(getApplicationContext());
                 if (taskId != -1) {
                     Task task = db.taskDao().getTaskById(taskId);
-                    if (task != null && task.isCompleted) {
-                        Log.d(TAG, "Task is completed, skipping notification");
+
+                    if (task == null) {
+                        Log.d(TAG, "Task not found (deleted), skipping notification for ID: " + taskId);
                         return Result.success();
                     }
+
+                    if (task.isCompleted) {
+                        Log.d(TAG, "Task is completed, skipping notification for: " + taskTitle);
+                        return Result.success();
+                    }
+
+                    taskTitle = task.title;
+                    Log.d(TAG, "Task exists and is active, showing notification for: " + taskTitle);
                 }
             } catch (Exception e) {
-                Log.w(TAG, "Could not check task status, showing notification anyway", e);
+                Log.e(TAG, "Error checking task status for ID " + taskId + ", skipping notification", e);
+                return Result.failure();
             }
 
-            // Create and show notification
             showNotification(taskTitle);
 
             Log.d(TAG, "Notification displayed successfully for task: " + taskTitle);
@@ -70,7 +78,6 @@ public class ReminderWorker extends Worker {
 
             String channelId = "study_reminders";
 
-            // Create notification channel with enhanced settings for background execution
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
                 NotificationChannel channel = new NotificationChannel(
                         channelId,
@@ -87,7 +94,6 @@ public class ReminderWorker extends Worker {
                 manager.createNotificationChannel(channel);
             }
 
-            // Create intent to open app when notification is tapped
             Intent intent = new Intent(getApplicationContext(), MainActivity.class);
             intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
             PendingIntent pendingIntent = PendingIntent.getActivity(
@@ -97,7 +103,6 @@ public class ReminderWorker extends Worker {
                     PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE
             );
 
-            // Build notification with enhanced settings for background execution
             NotificationCompat.Builder builder = new NotificationCompat.Builder(getApplicationContext(), channelId)
                     .setSmallIcon(android.R.drawable.ic_dialog_info)
                     .setContentTitle("Study Reminder")
@@ -112,7 +117,6 @@ public class ReminderWorker extends Worker {
                     .setWhen(System.currentTimeMillis())
                     .setShowWhen(true);
 
-            // Use current time for notification ID to avoid conflicts
             int notificationId = (int) System.currentTimeMillis();
             manager.notify(notificationId, builder.build());
 

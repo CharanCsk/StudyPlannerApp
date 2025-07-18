@@ -130,7 +130,6 @@ public class AddTaskActivity extends AppCompatActivity {
                             int reminderHourToUse = (reminderHour >= 0) ? reminderHour : 8;
                             int reminderMinuteToUse = (reminderMinute >= 0) ? reminderMinute : 0;
 
-                            // ✅ CHANGED: Use AlarmManager instead of WorkManager
                             AlarmReminderUtils.scheduleAlarmReminder(getApplicationContext(), task, reminderHourToUse, reminderMinuteToUse);
 
                             Log.d("AddTaskActivity", "Alarm reminder scheduled for " +
@@ -165,3 +164,4 @@ public class AddTaskActivity extends AppCompatActivity {
         });
     }
 }
+

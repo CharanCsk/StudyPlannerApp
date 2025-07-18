@@ -18,7 +18,6 @@ public class AlarmReminderUtils {
     public static void scheduleAlarmReminder(Context context, Task task, int hour, int minute) {
         Log.d(TAG, "Scheduling alarm reminders for task: " + task.title + " at " + hour + ":" + minute);
 
-        // Cancel existing alarms for this task
         cancelAlarmReminders(context, (int) task.id);
 
         AlarmManager alarmManager = (AlarmManager) context.getSystemService(Context.ALARM_SERVICE);
@@ -56,14 +55,14 @@ public class AlarmReminderUtils {
 
             if (notifyTime.getTimeInMillis() <= System.currentTimeMillis()) {
                 Log.d(TAG, "Skipping past time for day " + i);
-                continue; // Skip past times
+                continue;
             }
 
             Intent intent = new Intent(context, AlarmReminderReceiver.class);
             intent.putExtra("taskTitle", task.title);
             intent.putExtra("taskId", task.id);
 
-            int requestCode = (int) (task.id * 1000 + i); // Unique request code
+            int requestCode = (int) (task.id * 1000 + i);
             PendingIntent pendingIntent = PendingIntent.getBroadcast(
                     context,
                     requestCode,
@@ -71,7 +70,6 @@ public class AlarmReminderUtils {
                     PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE
             );
 
-            // Use setExactAndAllowWhileIdle for better reliability
             try {
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
                     alarmManager.setExactAndAllowWhileIdle(
@@ -93,7 +91,6 @@ public class AlarmReminderUtils {
 
             } catch (SecurityException e) {
                 Log.e(TAG, "Permission denied for exact alarms", e);
-                // Fallback to regular alarm
                 alarmManager.set(AlarmManager.RTC_WAKEUP, notifyTime.getTimeInMillis(), pendingIntent);
                 scheduledCount++;
             }
@@ -105,7 +102,6 @@ public class AlarmReminderUtils {
     public static void cancelAlarmReminders(Context context, int taskId) {
         AlarmManager alarmManager = (AlarmManager) context.getSystemService(Context.ALARM_SERVICE);
 
-        // Cancel up to 30 days worth of alarms (reasonable maximum)
         for (int i = 0; i <= 30; i++) {
             Intent intent = new Intent(context, AlarmReminderReceiver.class);
             int requestCode = taskId * 1000 + i;
@@ -125,7 +121,6 @@ public class AlarmReminderUtils {
         Log.d(TAG, "Cancelled alarm reminders for task ID: " + taskId);
     }
 
-    // Overloaded method for long taskId
     public static void cancelAlarmReminders(Context context, long taskId) {
         cancelAlarmReminders(context, (int) taskId);
     }

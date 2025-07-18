@@ -43,7 +43,6 @@ public class CalendarAdapter extends RecyclerView.Adapter<CalendarAdapter.Calend
             dayText = itemView.findViewById(R.id.tvCalendarDay);
             taskIndicator = itemView.findViewById(R.id.taskIndicator);
 
-            // Check if views are found
             if (dayText == null) {
                 Log.e("CalendarViewHolder", "dayText (tvCalendarDay) not found in layout!");
             }
@@ -72,7 +71,6 @@ public class CalendarAdapter extends RecyclerView.Adapter<CalendarAdapter.Calend
             CalendarDay day = calendarDays.get(position);
             Log.d(TAG, "Binding day " + day.day + " at position " + position);
 
-            // Set day number
             if (day.day == 0) {
                 holder.dayText.setText("");
                 holder.dayText.setEnabled(false);
@@ -84,12 +82,10 @@ public class CalendarAdapter extends RecyclerView.Adapter<CalendarAdapter.Calend
                 holder.dayText.setText(String.valueOf(day.day));
                 holder.dayText.setEnabled(true);
 
-                // Show task indicator if there are tasks
                 if (day.taskCount > 0) {
                     holder.taskIndicator.setVisibility(View.VISIBLE);
                     Log.d(TAG, "Day " + day.day + " has " + day.taskCount + " tasks");
 
-                    // Color code based on task types
                     if (day.hasOverdueTasks) {
                         holder.taskIndicator.setBackgroundColor(ContextCompat.getColor(context, android.R.color.holo_red_dark));
                         Log.d(TAG, "Day " + day.day + " has overdue tasks - red indicator");
@@ -104,7 +100,6 @@ public class CalendarAdapter extends RecyclerView.Adapter<CalendarAdapter.Calend
                     holder.taskIndicator.setVisibility(View.GONE);
                 }
 
-                // Highlight today
                 if (day.isToday) {
                     holder.dayText.setBackgroundResource(R.drawable.calendar_today_background);
                     holder.dayText.setTextColor(Color.WHITE);
@@ -121,22 +116,18 @@ public class CalendarAdapter extends RecyclerView.Adapter<CalendarAdapter.Calend
                     holder.dayText.setTextColor(Color.GRAY);
                 }
 
-                // Set click listener
                 holder.itemView.setOnClickListener(v -> {
                     Log.d(TAG, "Day " + day.day + " clicked!");
 
                     if (day.calendar != null && listener != null) {
                         Log.d(TAG, "Valid day clicked - calendar and listener available");
 
-                        // Clear previous selection
                         clearSelection();
 
-                        // Set new selection
                         day.isSelected = true;
                         selectedDate = day.calendar;
                         notifyDataSetChanged();
 
-                        // Notify listener
                         listener.onDateSelected(day.calendar);
                         Log.d(TAG, "Date selected successfully: " + CalendarUtils.getDisplayDateString(day.calendar));
 

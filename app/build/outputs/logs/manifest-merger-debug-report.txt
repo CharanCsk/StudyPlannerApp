@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:2:1-66:12
-INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:2:1-66:12
-INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:2:1-66:12
-INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:2:1-66:12
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:2:1-51:12
+INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:2:1-51:12
+INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:2:1-51:12
+INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:2:1-51:12
 MERGED from [androidx.databinding:viewbinding:8.11.1] C:\Users\chara\.gradle\caches\8.13\transforms\1abc916a77b1756ced9bbaec9104c431\transformed\jetified-viewbinding-8.11.1\AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\chara\.gradle\caches\8.13\transforms\4347c49e1512b26e12dcfeb7b5a540f4\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\chara\.gradle\caches\8.13\transforms\c323cb3391f7712fedcf9ddbc0b93cc5\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
@@ -61,40 +61,40 @@ MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\chara\.
 	xmlns:android
 		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:2:11-69
 uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:5:5-81
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:4:5-81
 MERGED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:27:5-81
 MERGED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:27:5-81
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:5:22-78
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:4:22-78
 uses-permission#android.permission.POST_NOTIFICATIONS
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:8:5-77
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:5:5-77
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:8:22-74
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:5:22-74
 uses-permission#android.permission.WAKE_LOCK
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:11:5-68
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:6:5-68
 MERGED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:25:5-68
 MERGED from [androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:25:5-68
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:11:22-65
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:6:22-65
 uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:14:5-95
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:7:5-95
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:14:22-92
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:7:22-92
 uses-permission#android.permission.VIBRATE
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:17:5-66
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:8:5-66
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:17:22-63
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:8:22-63
 uses-permission#android.permission.SCHEDULE_EXACT_ALARM
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:20:5-79
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:9:5-79
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:20:22-76
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:9:22-76
 uses-permission#android.permission.USE_EXACT_ALARM
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:23:5-74
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:10:5-74
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:23:22-71
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:10:22-71
 application
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:25:5-64:19
-INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:25:5-64:19
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:12:5-49:19
+INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:12:5-49:19
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\chara\.gradle\caches\8.13\transforms\4347c49e1512b26e12dcfeb7b5a540f4\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\chara\.gradle\caches\8.13\transforms\4347c49e1512b26e12dcfeb7b5a540f4\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\chara\.gradle\caches\8.13\transforms\c323cb3391f7712fedcf9ddbc0b93cc5\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
@@ -120,103 +120,103 @@ MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ch
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\c78b3d8c1a940b2bc777d584e2f71ec9\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:30:9-35
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:17:9-35
 	android:label
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:28:9-38
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:15:9-38
 	android:roundIcon
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:29:9-54
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:16:9-54
 	android:icon
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:27:9-43
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:14:9-43
 	android:allowBackup
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:26:9-35
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:13:9-35
 	android:theme
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:31:9-58
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:18:9-58
 activity#com.example.studyplanner.SplashActivity
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:33:9-38:20
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:20:9-25:20
 	android:exported
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:33:50-73
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:20:50-73
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:33:19-49
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:20:19-49
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:34:13-37:29
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:21:13-24:29
 action#android.intent.action.MAIN
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:35:17-69
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:22:17-69
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:35:25-66
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:22:25-66
 category#android.intent.category.LAUNCHER
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:36:17-77
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:23:17-77
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:36:27-74
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:23:27-74
 activity#com.example.studyplanner.MainActivity
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:40:9-74
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:27:9-74
 	android:exported
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:40:48-71
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:27:48-71
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:40:19-47
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:27:19-47
 activity#com.example.studyplanner.AddTaskActivity
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:41:9-77
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:28:9-77
 	android:exported
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:41:51-74
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:28:51-74
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:41:19-50
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:28:19-50
 activity#com.example.studyplanner.EditTaskActivity
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:42:9-79
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:29:9-79
 	android:exported
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:42:52-76
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:29:52-76
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:42:19-51
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:29:19-51
 activity#com.example.studyplanner.FreeTimeActivity
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:43:9-112
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:30:9-112
 	android:label
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:43:52-84
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:30:52-84
 	android:exported
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:43:85-109
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:30:85-109
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:43:19-51
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:30:19-51
 activity#com.example.studyplanner.ScheduleActivity
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:44:9-79
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:31:9-79
 	android:exported
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:44:52-76
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:31:52-76
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:44:19-51
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:31:19-51
 receiver#com.example.studyplanner.BootReceiver
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:47:9-57:20
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:33:9-43:20
 	android:enabled
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:48:13-35
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:34:13-35
 	android:exported
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:49:13-36
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:35:13-36
 	android:directBootAware
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:50:13-43
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:36:13-43
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:47:19-47
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:33:19-47
 intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.LOCKED_BOOT_COMPLETED+action:name:android.intent.action.QUICKBOOT_POWERON+category:name:android.intent.category.DEFAULT
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:51:13-56:29
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:37:13-42:29
 	android:priority
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:51:28-51
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:37:28-51
 action#android.intent.action.BOOT_COMPLETED
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:52:17-79
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:38:17-79
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:52:25-76
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:38:25-76
 action#android.intent.action.QUICKBOOT_POWERON
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:53:17-82
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:39:17-82
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:53:25-79
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:39:25-79
 action#android.intent.action.LOCKED_BOOT_COMPLETED
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:54:17-86
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:40:17-86
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:54:25-83
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:40:25-83
 category#android.intent.category.DEFAULT
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:55:17-76
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:41:17-76
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:55:27-73
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:41:27-73
 receiver#com.example.studyplanner.AlarmReminderReceiver
-ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:60:9-62:40
+ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:45:9-47:40
 	android:enabled
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:61:13-35
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:46:13-35
 	android:exported
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:62:13-37
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:47:13-37
 	android:name
-		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:60:19-56
+		ADDED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:45:19-56
 uses-sdk
 INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml

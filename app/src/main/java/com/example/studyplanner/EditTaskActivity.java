@@ -172,7 +172,6 @@ public class EditTaskActivity extends AppCompatActivity {
 
                 runOnUiThread(() -> {
                     try {
-                        // ✅ CHANGED: Use AlarmManager instead of WorkManager
                         AlarmReminderUtils.cancelAlarmReminders(getApplicationContext(), (int) currentTask.id);
                         Log.d("EditTaskActivity", "Cancelled old alarm reminders for task: " + currentTask.id);
 
@@ -180,7 +179,6 @@ public class EditTaskActivity extends AppCompatActivity {
                             int reminderHourToUse = (reminderHour >= 0) ? reminderHour : 8;
                             int reminderMinuteToUse = (reminderMinute >= 0) ? reminderMinute : 0;
 
-                            // ✅ CHANGED: Use AlarmManager instead of WorkManager
                             AlarmReminderUtils.scheduleAlarmReminder(getApplicationContext(), currentTask, reminderHourToUse, reminderMinuteToUse);
 
                             String reminderMsg = (reminderHour >= 0) ?

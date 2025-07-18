@@ -1,4 +1,3 @@
-// BootReceiver.java
 package com.example.studyplanner;
 
 import android.content.BroadcastReceiver;
@@ -20,7 +19,6 @@ public class BootReceiver extends BroadcastReceiver {
 
             Log.d(TAG, "Boot completed (" + action + "), rescheduling alarm reminders");
 
-            // Re-schedule all active task reminders
             rescheduleAllReminders(context);
         }
     }
@@ -28,23 +26,19 @@ public class BootReceiver extends BroadcastReceiver {
     private void rescheduleAllReminders(Context context) {
         new Thread(() -> {
             try {
-                // Get your database instance
                 AppDatabase database = AppDatabase.getInstance(context);
 
-                // Get all active tasks (not completed) with due dates
                 List<Task> activeTasks = database.taskDao().getActiveTasksWithDueDates();
 
                 Log.d(TAG, "Found " + activeTasks.size() + " active tasks to reschedule");
 
-                // Reschedule reminders for each active task
                 for (Task task : activeTasks) {
                     if (task.dueDate != null && !task.isCompleted) {
-                        // Use AlarmManager instead of WorkManager
                         AlarmReminderUtils.scheduleAlarmReminder(
                                 context,
-                                task, // Pass the entire task object
-                                8,    // Default hour (8 AM)
-                                0     // Default minute
+                                task,
+                                8,
+                                0
                         );
                         Log.d(TAG, "Rescheduled alarm reminder for task: " + task.title);
                     }

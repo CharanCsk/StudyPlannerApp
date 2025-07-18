@@ -48,7 +48,6 @@ public class NotificationHelper {
         NotificationManager notificationManager =
                 (NotificationManager) context.getSystemService(Context.NOTIFICATION_SERVICE);
 
-        // Use timestamp for unique notification ID
         int notificationId = (int) System.currentTimeMillis();
         notificationManager.notify(notificationId, builder.build());
 
@@ -68,7 +67,7 @@ public class NotificationHelper {
             channel.setLightColor(Color.BLUE);
             channel.setVibrationPattern(new long[]{0, 1000, 500, 1000});
             channel.setLockscreenVisibility(NotificationCompat.VISIBILITY_PUBLIC);
-            channel.setBypassDnd(true); // Allow notifications even in Do Not Disturb
+            channel.setBypassDnd(true);
 
             NotificationManager notificationManager =
                     context.getSystemService(NotificationManager.class);
