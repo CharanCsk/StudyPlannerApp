@@ -9,26 +9,26 @@
 9        android:targetSdkVersion="34" />
 10
 11    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
-11-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:4:5-81
-11-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:4:22-78
+11-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:4:5-81
+11-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:4:22-78
 12    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
-12-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:5:5-77
-12-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:5:22-74
+12-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:5:5-77
+12-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:5:22-74
 13    <uses-permission android:name="android.permission.WAKE_LOCK" />
-13-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:6:5-68
-13-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:6:22-65
+13-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:6:5-68
+13-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:6:22-65
 14    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
-14-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:7:5-95
-14-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:7:22-92
+14-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:7:5-95
+14-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:7:22-92
 15    <uses-permission android:name="android.permission.VIBRATE" />
-15-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:8:5-66
-15-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:8:22-63
+15-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:8:5-66
+15-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:8:22-63
 16    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
-16-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:9:5-79
-16-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:9:22-76
+16-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:9:5-79
+16-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:9:22-76
 17    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
-17-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:10:5-74
-17-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:10:22-71
+17-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:10:5-74
+17-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:10:22-71
 18    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 18-->[androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:26:5-79
 18-->[androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:26:22-76
@@ -48,110 +48,110 @@
 25-->[androidx.core:core:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\c78b3d8c1a940b2bc777d584e2f71ec9\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
 26
 27    <application
-27-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:12:5-49:19
+27-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:12:5-49:19
 28        android:allowBackup="true"
-28-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:13:9-35
+28-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:13:9-35
 29        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
 29-->[androidx.core:core:1.9.0] C:\Users\chara\.gradle\caches\8.13\transforms\c78b3d8c1a940b2bc777d584e2f71ec9\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
 30        android:debuggable="true"
 31        android:extractNativeLibs="false"
 32        android:icon="@mipmap/ic_launcher"
-32-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:14:9-43
+32-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:14:9-43
 33        android:label="Study Planner"
-33-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:15:9-38
+33-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:15:9-38
 34        android:roundIcon="@mipmap/ic_launcher_round"
-34-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:16:9-54
+34-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:16:9-54
 35        android:supportsRtl="true"
-35-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:17:9-35
+35-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:17:9-35
 36        android:testOnly="true"
 37        android:theme="@style/Base.Theme.StudyPlannerApp" >
-37-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:18:9-58
+37-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:18:9-58
 38        <activity
-38-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:20:9-25:20
+38-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:20:9-25:20
 39            android:name="com.example.studyplanner.SplashActivity"
-39-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:20:19-49
+39-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:20:19-49
 40            android:exported="true" >
-40-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:20:50-73
+40-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:20:50-73
 41            <intent-filter>
-41-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:21:13-24:29
+41-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:21:13-24:29
 42                <action android:name="android.intent.action.MAIN" />
-42-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:22:17-69
-42-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:22:25-66
+42-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:22:17-69
+42-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:22:25-66
 43
 44                <category android:name="android.intent.category.LAUNCHER" />
-44-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:23:17-77
-44-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:23:27-74
+44-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:23:17-77
+44-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:23:27-74
 45            </intent-filter>
 46        </activity>
 47        <activity
-47-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:27:9-74
+47-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:27:9-74
 48            android:name="com.example.studyplanner.MainActivity"
-48-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:27:19-47
+48-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:27:19-47
 49            android:exported="true" />
-49-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:27:48-71
+49-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:27:48-71
 50        <activity
-50-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:28:9-77
+50-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:28:9-77
 51            android:name="com.example.studyplanner.AddTaskActivity"
-51-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:28:19-50
+51-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:28:19-50
 52            android:exported="true" />
-52-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:28:51-74
+52-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:28:51-74
 53        <activity
-53-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:29:9-79
+53-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:29:9-79
 54            android:name="com.example.studyplanner.EditTaskActivity"
-54-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:29:19-51
+54-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:29:19-51
 55            android:exported="false" />
-55-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:29:52-76
+55-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:29:52-76
 56        <activity
-56-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:30:9-112
+56-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:30:9-112
 57            android:name="com.example.studyplanner.FreeTimeActivity"
-57-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:30:19-51
+57-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:30:19-51
 58            android:exported="false"
-58-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:30:85-109
+58-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:30:85-109
 59            android:label="Manage Free Time" />
-59-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:30:52-84
+59-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:30:52-84
 60        <activity
-60-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:31:9-79
+60-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:31:9-79
 61            android:name="com.example.studyplanner.ScheduleActivity"
-61-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:31:19-51
+61-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:31:19-51
 62            android:exported="false" />
-62-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:31:52-76
+62-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:31:52-76
 63
 64        <receiver
-64-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:33:9-43:20
+64-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:33:9-43:20
 65            android:name="com.example.studyplanner.BootReceiver"
-65-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:33:19-47
+65-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:33:19-47
 66            android:directBootAware="true"
-66-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:36:13-43
+66-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:36:13-43
 67            android:enabled="true"
-67-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:34:13-35
+67-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:34:13-35
 68            android:exported="true" >
-68-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:35:13-36
+68-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:35:13-36
 69            <intent-filter android:priority="1000" >
-69-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:37:13-42:29
-69-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:37:28-51
+69-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:37:13-42:29
+69-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:37:28-51
 70                <action android:name="android.intent.action.BOOT_COMPLETED" />
-70-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:38:17-79
-70-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:38:25-76
+70-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:38:17-79
+70-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:38:25-76
 71                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
-71-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:39:17-82
-71-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:39:25-79
+71-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:39:17-82
+71-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:39:25-79
 72                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
-72-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:40:17-86
-72-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:40:25-83
+72-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:40:17-86
+72-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:40:25-83
 73
 74                <category android:name="android.intent.category.DEFAULT" />
-74-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:41:17-76
-74-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:41:27-73
+74-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:41:17-76
+74-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:41:27-73
 75            </intent-filter>
 76        </receiver>
 77        <receiver
-77-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:45:9-47:40
+77-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:45:9-47:40
 78            android:name="com.example.studyplanner.AlarmReminderReceiver"
-78-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:45:19-56
+78-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:45:19-56
 79            android:enabled="true"
-79-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:46:13-35
+79-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:46:13-35
 80            android:exported="false" />
-80-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:47:13-37
+80-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:47:13-37
 81
 82        <provider
 82-->[androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:31:9-39:20
@@ -320,8 +320,8 @@
 166            <intent-filter>
 166-->[androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:116:13-120:29
 167                <action android:name="android.intent.action.BOOT_COMPLETED" />
-167-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:38:17-79
-167-->C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\AndroidManifest.xml:38:25-76
+167-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:38:17-79
+167-->C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\AndroidManifest.xml:38:25-76
 168                <action android:name="android.intent.action.TIME_SET" />
 168-->[androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:118:17-73
 168-->[androidx.work:work-runtime:2.7.1] C:\Users\chara\.gradle\caches\8.13\transforms\2b9d7d2c2bb094d17df76a481c870e64\transformed\work-runtime-2.7.1\AndroidManifest.xml:118:25-70

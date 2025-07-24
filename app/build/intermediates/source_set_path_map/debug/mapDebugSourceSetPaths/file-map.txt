@@ -31,10 +31,10 @@ com.example.studyplanner.app-sqlite-framework-2.4.0-29 C:\Users\chara\.gradle\ca
 com.example.studyplanner.app-cardview-1.0.0-30 C:\Users\chara\.gradle\caches\8.13\transforms\d89ec745d0c4e744ff022362803e0194\transformed\cardview-1.0.0\res
 com.example.studyplanner.app-coordinatorlayout-1.1.0-31 C:\Users\chara\.gradle\caches\8.13\transforms\e4d00ae03980869ae5774dbd970c1243\transformed\coordinatorlayout-1.1.0\res
 com.example.studyplanner.app-sqlite-2.4.0-32 C:\Users\chara\.gradle\caches\8.13\transforms\eda85ace2c05257a4fd69cced0edb796\transformed\sqlite-2.4.0\res
-com.example.studyplanner.app-pngs-33 C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\build\generated\res\pngs\debug
-com.example.studyplanner.app-resValues-34 C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\build\generated\res\resValues\debug
-com.example.studyplanner.app-packageDebugResources-35 C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
-com.example.studyplanner.app-packageDebugResources-36 C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
-com.example.studyplanner.app-debug-37 C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\build\intermediates\merged_res\debug\mergeDebugResources
-com.example.studyplanner.app-debug-38 C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\debug\res
-com.example.studyplanner.app-main-39 C:\Users\chara\Downloads\StudyPlannerApp_FinalFixed\app\src\main\res
+com.example.studyplanner.app-pngs-33 C:\Users\chara\Downloads\StudyPlannerApp\app\build\generated\res\pngs\debug
+com.example.studyplanner.app-resValues-34 C:\Users\chara\Downloads\StudyPlannerApp\app\build\generated\res\resValues\debug
+com.example.studyplanner.app-packageDebugResources-35 C:\Users\chara\Downloads\StudyPlannerApp\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.studyplanner.app-packageDebugResources-36 C:\Users\chara\Downloads\StudyPlannerApp\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.studyplanner.app-debug-37 C:\Users\chara\Downloads\StudyPlannerApp\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.studyplanner.app-debug-38 C:\Users\chara\Downloads\StudyPlannerApp\app\src\debug\res
+com.example.studyplanner.app-main-39 C:\Users\chara\Downloads\StudyPlannerApp\app\src\main\res
